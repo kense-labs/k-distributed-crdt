@@ -16,5 +16,9 @@ fn main() {
     let bad = distributed_crdt::merge_state(neg[..], an[..], bp[..], bn[..], dp[..], dn[..]);
     assert(!bad.ok && bad.rc == 1);
     assert(distributed_crdt::crdt_diagnostic(bad.rc) == "negative CRDT counter component rejected");
+    // edge coverage
+    let short_a: i64[2] = [1, 2];
+    let inv = distributed_crdt::merge_state(short_a[..], an[..], bp[..], bn[..], dp[..], dn[..]);
+    assert(!inv.ok && inv.rc == 1);
     print("E2E OK");
 }

@@ -1,6 +1,6 @@
 package {
     name = "distributed_crdt"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0787 K 冲突自由数据类型 (数据与存储 / 分布式协调)"
