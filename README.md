@@ -1,6 +1,6 @@
 # k-distributed-crdt
 
-K0787 · 冲突自由数据类型 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0787 · 冲突自由数据类型 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 PN-Counter 状态型 CvRDT 合并器，逐节点对增/减向量取最大值，满足交换律、结合律与重放幂等性。
 
@@ -11,7 +11,7 @@ PN-Counter 状态型 CvRDT 合并器，逐节点对增/减向量取最大值，�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import distributed_crdt;`：
 
 ```sh
-k add kense-labs/k-distributed-crdt --version "^0.1.0"
+k add kense-labs/k-distributed-crdt --version "^0.1.1"
 k lock
 k audit
 ```
