@@ -1,0 +1,8 @@
+{
+  "scope": "PN-Counter 状态型 CvRDT 合并器，逐节点对增/减向量取最大值，满足交换律、结合律与重放幂等性。",
+  "domain": "3 节点副本 P/N 向量状态与重复消息重放组合共 32 组 CRDT 合并。",
+  "mutant": [
+    "        dst_p[i] = core::max_u(a_p[i], b_p[i]);",
+    "        dst_p[i] = a_p[i] + b_p[i];"
+  ]
+}
