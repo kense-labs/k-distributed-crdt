@@ -1,4 +1,4 @@
-namespace core;
+namespace distributed_crdt_core;
 
 import std;
 

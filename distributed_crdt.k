@@ -1,7 +1,7 @@
 namespace distributed_crdt;
 
 import std;
-import .internal.core;
+import .internal.distributed_crdt_core;
 
 struct CrdtReport {
     ok:        bool = false,
@@ -23,8 +23,8 @@ fn merge_state(a_p: const i64[:], a_n: const i64[:], b_p: const i64[:], b_n: con
         if a_p[i] < 0 || a_n[i] < 0 || b_p[i] < 0 || b_n[i] < 0 {
             return CrdtReport { ok: false, rc: 1, net_value: 0 };
         }
-        dst_p[i] = core::max_u(a_p[i], b_p[i]);
-        dst_n[i] = core::max_u(a_n[i], b_n[i]);
+        dst_p[i] = distributed_crdt_core::max_u(a_p[i], b_p[i]);
+        dst_n[i] = distributed_crdt_core::max_u(a_n[i], b_n[i]);
         net += dst_p[i] - dst_n[i];
     }
     return CrdtReport { ok: true, rc: 0, net_value: net };
